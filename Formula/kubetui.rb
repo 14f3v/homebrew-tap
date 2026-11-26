@@ -5,21 +5,21 @@
 class Kubetui < Formula
   desc "A terminal UI for managing and monitoring Kubernetes clusters"
   homepage "https://github.com/14f3v/kubectl-tui"
-  version "1.2.0"
+  version "1.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.2.0/kubetui_1.2.0_darwin_amd64.tar.gz"
-      sha256 "ae719b9fb4f871fc3d71801a5745be52213f072c20bb3e8f2f65d626d5c5a031"
+      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.3.0/kubetui_1.3.0_darwin_amd64.tar.gz"
+      sha256 "5fef0bab9a8f5a46a413c1914ed5f2b98551b15d40f8772a48e2cea8cc08727c"
 
       define_method(:install) do
         bin.install "kubetui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.2.0/kubetui_1.2.0_darwin_arm64.tar.gz"
-      sha256 "cb90e7513f82a899655796d5d1b2bdddcecc35d6fb0d2d5aeccbd8d52a15acd0"
+      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.3.0/kubetui_1.3.0_darwin_arm64.tar.gz"
+      sha256 "0b77c9c4d7f594cb0135ecdd3da05cf893783e4f6763233dcbdf857517b350d7"
 
       define_method(:install) do
         bin.install "kubetui"
@@ -29,15 +29,15 @@ class Kubetui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.2.0/kubetui_1.2.0_linux_amd64.tar.gz"
-      sha256 "a5f5c1dfb6537d84d2b8006fa8055b60b1ed77cfe50cac3d336d9417759d1b99"
+      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.3.0/kubetui_1.3.0_linux_amd64.tar.gz"
+      sha256 "e22e5b2b4a901d7553906c74c10035d392fbb1b2ef2a6de2ca50dbe589abd137"
       define_method(:install) do
         bin.install "kubetui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.2.0/kubetui_1.2.0_linux_arm64.tar.gz"
-      sha256 "039f0e456a04d6f0ddbbffcc3a95f6d612f3732da9f3a19d7349fb57631b8618"
+      url "https://github.com/14f3v/kubectl-tui/releases/download/v1.3.0/kubetui_1.3.0_linux_arm64.tar.gz"
+      sha256 "b14558afdf28d5f019e6bae5054c779ee0c2c8c5fdca0ffda6ad82e122091f8e"
       define_method(:install) do
         bin.install "kubetui"
       end
